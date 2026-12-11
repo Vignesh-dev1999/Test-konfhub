@@ -19,11 +19,14 @@ test.describe('Checkout Page Tests', () => {
     });
 
     test('TC-01: Navigate to event page and verify page loads', async () => {
-    test.setTimeout(60000);
+      // this the second for 1min
+        test.setTimeout(60000);
+
 
     console.log('  Navigating to event page...');
     await page.goto(TEST_URL, {
         waitUntil: 'domcontentloaded',
+        // this the second for 1min
         timeout: 30000
     });
     await page.waitForTimeout(2000);
