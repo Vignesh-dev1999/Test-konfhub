@@ -21,6 +21,8 @@ test.describe('Login Page Tests', () => {
     await page.waitForTimeout(3000);
     
     // Click sign in button
+    await page.click('button:has-text("Sign In")');
     
+    await page.waitForTimeout(5000);
   });
 });
