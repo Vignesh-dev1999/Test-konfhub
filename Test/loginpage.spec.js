@@ -9,10 +9,10 @@ test.describe('Login Page Tests', () => {
     await page.waitForLoadState('networkidle');
     
     // Enter email
-    await page.fill('input[placeholder="Enter your email"]', 'qa@konfhub.com');
+    await page.fill('input[placeholder="Enter your email"]', '------');
     
     // Enter password
-    await page.fill('input[placeholder="Enter your password"]', 'QaTest@1234');
+    await page.fill('input[placeholder="Enter your password"]', '--------');
     
     // Check "I am not a robot" checkbox
     await page.check('input[type="checkbox"]');
